@@ -8,7 +8,7 @@
 
 ## 开发安装
 
-使用 Node.js 18 以上。将单独交付的 apply-ui-template 文件夹放入项目 .agents/skills/ 或个人技能目录。为开发助手进程设置 UI_LIBRARY 为本库绝对路径。仅本机试点已设默认路径。重新打开任务，输入“$apply-ui-template 先看可用模板”。
+使用 Node.js 18 以上。将单独交付的 apply-ui-template 文件夹放入项目 .agents/skills/ 或个人技能目录。默认通过 gh auth login 登录自己的 GitHub 账号，具备仓库读取权限即可使用。不联网时可设置 UI_LIBRARY 为本库绝对路径。重新打开任务，输入“$apply-ui-template 先看可用模板”。
 
 ## 版本发布与远程接入
 
@@ -21,3 +21,11 @@
 ## 新增模板
 
 在 templates 下新增编号目录，放 skin.css 及其引用的同级静态文件（英文字母、数字、下划线或短横线）。按 catalog.json 现有条目登记唯一编号与版本，提供 previews/编号.jpg，在库根目录运行 node build.mjs 更新目录与校验清单。发布前对照规范.md 逐项验收。禁止把业务数据、令牌或原项目整体带入模板。
+
+## 透明元素
+
+青碧与蓝晶通过 catalog.json 的 elements 绑定同一素材包，accent 指定各自主题色。设计师可下载[透明元素 11 原稿](https://github.com/2468993903-cyber/adaptive-ui/releases/tag/elements11-v1)，无需为每个模板重复保存。当前索引仅收录已导出的 18 个 PNG，非全部 Sketch 图层。
+
+开发者使用更新后的 Skill：在 Skill 目录执行 `node scripts/template.mjs elements jade@1.0.0 底座` 查找，再用 `node scripts/template.mjs element jade@1.0.0 beam ./beam.png` 获取单个素材，不覆盖已有文件。单色装饰可用 mask: url(./beam.png) center/contain no-repeat 配合 background-color: var(--accent)；多色图按原图使用。
+
+新增素材时放入对应 elements 目录并登记 index.json 中的 id、tags、source，运行 node build.mjs 更新尺寸和校验值，提交素材与索引。素材按目录提交版本独立获取，不修改已有皮肤标签。

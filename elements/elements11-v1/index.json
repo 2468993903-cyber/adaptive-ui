@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tank",
+    "tags": "液位 水柱 容量 储量",
+    "source": "093378A6-AFA9-4BC8-AF97-B6A8F742E707.png",
+    "sha256": "81f216592983b17932c06017c2e928247fbd6e1aa3b65e98732899069ca0a10b",
+    "width": 196,
+    "height": 245
+  },
+  {
+    "id": "halo",
+    "tags": "圆环 光圈 环图",
+    "source": "0F8EADA8-B63F-4564-A64D-57206FF2B91C.png",
+    "sha256": "bc4b15144599855a81fd7d5838030f2b72d7e6cbd40c4d85f307f122322d237a",
+    "width": 177,
+    "height": 176
+  },
+  {
+    "id": "cube",
+    "tags": "立方体 数据节点 图标",
+    "source": "3FAEF581-188C-4BBE-8E7D-470C389B992D.png",
+    "sha256": "32dc563453bf2a7a6f01c10a276ea57b6dd0cf46cfcc97b5ed093a8cba5b74d0",
+    "width": 107,
+    "height": 121
+  },
+  {
+    "id": "orbit",
+    "tags": "渐变环 环图 光圈",
+    "source": "4A461768-C897-4BF3-B24C-E41AC8C17126.png",
+    "sha256": "2b9871fd8ac95cdbd3877e87bd6f235823c7e67d8fed0a1b8816b50d28f101bc",
+    "width": 79,
+    "height": 79
+  },
+  {
+    "id": "forward",
+    "tags": "双箭头 流程 方向",
+    "source": "65E0BF47-1111-4CD6-9217-5A9961112388.png",
+    "sha256": "09cc065bac44084219d1e8f1ae0fea3c47ea1ec41d40179be374d7d35e7d0b86",
+    "width": 117,
+    "height": 116
+  },
+  {
+    "id": "frame",
+    "tags": "矩形 边框 面板",
+    "source": "86609619-726D-40F4-9ABD-586BE4C890E8.png",
+    "sha256": "fb262b6716f0945480bd2ce15a736462f924df1336e02f6a1394e5f8161e14bb",
+    "width": 285,
+    "height": 366
+  },
+  {
+    "id": "hex",
+    "tags": "六边形 边框 图标",
+    "source": "88ACB7E1-BD13-4DB8-A9BF-A29BF3123EF4.png",
+    "sha256": "90d6e8b981d81fa90c674c7a6713bf4573008eaa970d79b948fa8fc5d84ff615",
+    "width": 117,
+    "height": 102
+  },
+  {
+    "id": "beam",
+    "tags": "光柱 底座 能量台 指标",
+    "source": "9FABD751-E53E-4DAE-AEE4-4F69267A0573.png",
+    "sha256": "f91700902e8a3cbf39af94620362abdead79c03295464f55d6be3dc847c6c58a",
+    "width": 218,
+    "height": 195
+  },
+  {
+    "id": "locator",
+    "tags": "地图 定位 标记 站点",
+    "source": "AB36D2E0-C4BE-41F7-AB0B-3FA802D13E0F.png",
+    "sha256": "5157ddba0ee4c298b31c08e78a2519c65a4cfda391bae0627fc4a49bf8320455",
+    "width": 46,
+    "height": 46
+  },
+  {
+    "id": "alert",
+    "tags": "地图 告警 标记 超时",
+    "source": "CCC4AC92-B8BB-405F-BCFA-AFA324A7BF13.png",
+    "sha256": "5a1f6fee03546ed4d790de290d56237a69d21c13f5ab212656240e5aae5cc76e",
+    "width": 22,
+    "height": 25
+  },
+  {
+    "id": "corner",
+    "tags": "切角 标签 背景",
+    "source": "E61C8024-76E5-46CD-95A7-9509F668DE8A.png",
+    "sha256": "3c38137ddf9233d1a8090a6b4f754dd3654afefc3ea688f19988856d050b87af",
+    "width": 50,
+    "height": 54
+  },
+  {
+    "id": "measure-strip",
+    "tags": "措施 条带 进度",
+    "source": "measure-strip.png",
+    "sha256": "080074c837f8891018f8cb39c7a2661da8a8437ee97e34c5477a06d7d57002fd",
+    "width": 492,
+    "height": 32
+  },
+  {
+    "id": "month-strip",
+    "tags": "月份 时间 条带",
+    "source": "month-strip.png",
+    "sha256": "0461efe31c18e0b20d06a85db4f1b9bdc798bc9d8c1ded749582b199270f6de3",
+    "width": 492,
+    "height": 31
+  },
+  {
+    "id": "risk-platform",
+    "tags": "风险 底座 指标 台座",
+    "source": "risk-platform.png",
+    "sha256": "8d312f58c0fd2f42ea4fb7a7ce609be88ec36c17b314a435418165482ac61143",
+    "width": 316,
+    "height": 411
+  },
+  {
+    "id": "stage-arrow",
+    "tags": "阶段 箭头 流程",
+    "source": "stage-arrow.png",
+    "sha256": "be9363b9c1451798c1cf539de0d1f519a3cb6053d4c77663a3c392c50efbfb7f",
+    "width": 101,
+    "height": 66
+  },
+  {
+    "id": "stage-badge",
+    "tags": "徽章 阶段 流程",
+    "source": "stage-badge.png",
+    "sha256": "4f4313db13a5883f68bca69e0936d65e72389e3dc24301469b55dc547496fc7e",
+    "width": 258,
+    "height": 225
+  },
+  {
+    "id": "task-strip",
+    "tags": "任务 进度 条带",
+    "source": "task-strip.png",
+    "sha256": "1fb67e3338e934bfcd4d250c4ea2dfaad1d10da512af5174fbbe6d9412219555",
+    "width": 492,
+    "height": 31
+  },
+  {
+    "id": "window-grid",
+    "tags": "网格 背景 底纹",
+    "source": "window-grid.png",
+    "sha256": "9d514773e73ae2370e00965a2bd07ac437663a0af4e11ace4b46dcea25dbc716",
+    "width": 374,
+    "height": 480
+  }
+]
