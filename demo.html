@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>模板试穿 · 模拟数据</title>
+<link rel="stylesheet" href="dashboard.css"><link id="skin" rel="stylesheet">
+<style>
+body{margin:0} .au-metrics>div{border-left:2px solid var(--accent);padding-left:var(--pad)}
+.au-content svg{display:block;width:100%;height:clamp(180px,32vh,480px);color:var(--accent)}
+.axis, .row,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.row{padding:var(--pad) 0;border-bottom:1px solid #a9dcff33}
+button{color:inherit;font:inherit;padding:6px 12px;border:1px solid currentColor;background:none;cursor:pointer}
+footer{margin-top:var(--space-6)}
+</style>
+<main class="au-screen"><h1 class="au-title">电网运行总览</h1>
+<div class="au-metrics"></div>
+<div class="au-grid"><section class="au-panel"><h2 class="au-heading">全网负荷趋势</h2><div class="au-content">
+<div class="au-caption">今日负荷（MW）</div>
+<svg viewBox="0 0 720 240" preserveAspectRatio="none" role="img" aria-label="今日负荷趋势，模拟数据">
+<defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".42"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+<path stroke="#aecfff44" stroke-dasharray="4 6" d="M0 30H720 M0 90H720 M0 150H720 M0 210H720"/>
+<path id="curve" d="M0 151L30 170 60 156 90 180 120 183 150 176 180 165 210 120 240 130 270 70 300 82 330 50 360 93 390 102 420 85 450 58 480 70 510 37 540 62 570 48 600 85 630 124 660 110 690 134 720 146" stroke="currentColor" stroke-width="3" fill="none"/>
+<use href="#curve" fill="url(#fade)" style="display:none"/><path id="area" fill="url(#fade)"/>
+</svg><div class="axis au-caption"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div></div></section>
+<section class="au-panel"><h2 class="au-heading">分区负荷</h2><div class="au-content" id="regions"></div></section></div>
+<footer><span class="au-caption">模拟数据 · 仅用于模板预览</span><button id="stress">测试长标题与 7 项指标</button></footer></main>
+<script>
+const board=document.querySelector('main')
+const chosen=new URLSearchParams(location.search).get('id')||'jade'
+if(!/^[a-z0-9-]+$/.test(chosen)) throw Error('模板编号无效')
+board.dataset.skin=chosen
+document.querySelector('#skin').href='templates/'+chosen+'/skin.css'
+document.querySelector('#area').setAttribute('d',document.querySelector('#curve').getAttribute('d')+'V240H0Z')
+const metrics=[['当前负荷 / MW','3,268'],['今日最高 / MW','4,163'],['今日最低 / MW','2,090'],['新能源占比','31.6%'],['运行站点','186'],['在运设备','1,239'],['负荷率','78.5%']]
+let expanded=false
+function update(){
+ document.querySelector('.au-metrics').innerHTML=metrics.slice(0,expanded?7:4).map(([label,value])=>'<div>'+label+'<strong class="au-value">'+value+'</strong></div>').join('')
+ document.querySelector('.au-heading').textContent=expanded?'各供电分区及重点站点二十四小时用电负荷变化趋势与峰谷时段分析':'全网负荷趋势'
+ document.querySelector('#stress').textContent=expanded?'恢复默认内容':'测试长标题与 7 项指标'
+}
+document.querySelector('#stress').onclick=()=>{expanded=!expanded;update()}
+document.querySelector('#regions').innerHTML=['北部','东部','西部','南部','中心'].map((name,index)=>'<div class="row">'+name+'分区<strong>'+[865,744,690,526,443][index]+' MW</strong></div>').join('')
+update()
+</script></html>

@@ -1,0 +1,15 @@
+.au-ui, .au-screen {
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+  --space-5:20px; --space-6:24px; --space-8:32px;
+  --gap:var(--space-4); --pad:var(--space-4); --edge:var(--space-6);
+  --caption:13px; --body:16px; --heading:18px; --title:24px; --metric:32px;
+  --weight-body:400; --weight-label:500; --weight-heading:600;
+  --line:1.5; --line-heading:1.35; --line-title:1.25;
+  font:var(--weight-body) var(--body)/var(--line) "PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:normal;
+}
+:where(.au-ui) .au-title {font-size:var(--title);line-height:var(--line-title);font-weight:var(--weight-heading)}
+:where(.au-ui) .au-heading {font-size:var(--heading);line-height:var(--line-heading);font-weight:var(--weight-heading)}
+:where(.au-ui) .au-caption {font-size:max(12px,var(--caption))}
+:where(.au-ui) .au-value {font-size:var(--metric);line-height:var(--line-title);font-weight:var(--weight-heading)}

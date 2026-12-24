@@ -1,0 +1,18 @@
+.au-screen[data-skin="azure"] {
+  --text:#f1f7ff;--accent:#53dfff;--muted:#b1cdec;--surface:#001436;--mast:none;
+  background:#001436 url("sky.png") center top/100% 100% no-repeat;
+}
+.au-screen[data-skin="azure"] .au-panel {
+  border:1px solid #217bcb90;background:#021844d6;
+}
+.au-screen[data-skin="azure"] .au-panel::before {
+  content:"";position:absolute;pointer-events:none;inset:-1px;
+  background:linear-gradient(#99faff,#158aff) left top/22px 2px,linear-gradient(#99faff,#158aff) right top/22px 2px,linear-gradient(90deg,#23cdff,transparent) left bottom/120px 2px;
+  background-repeat:no-repeat
+}
+.au-screen[data-skin="azure"] .au-heading {
+  background:linear-gradient(108deg,#076ee8a8 0%,#0449b655 48%,transparent 48%),linear-gradient(90deg,#095ac091,#06387c14);
+  border-bottom:1px solid #1487ff66;
+}
+.au-screen[data-skin="azure"] .au-heading::before {content:"";position:absolute;left:18px;top:13px;transform:skew(-34deg);background:var(--accent);width:6px;height:14px;box-shadow:9px 0 #2a88ff}
+@media(max-width:900px){.au-screen[data-skin="azure"]{background:#001436}}

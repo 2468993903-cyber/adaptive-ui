@@ -1,0 +1,16 @@
+{
+  "jade@1.0.0": {
+    "foundation.css": "b04b880e17eba0a1b58d5edeef4074c41c98f757b03396c07bcd4753fe4aa078",
+    "dashboard.css": "08713e123b3cb9ad2e94a2d68afc95521d6dfd64c4f8e812929248fe71e256ba",
+    "templates/jade/bar.svg": "d4d6891b605d47165009c2648fb367a969fd048b1e10821688cae7fbb7b6820f",
+    "templates/jade/mark.svg": "8d9abbb17ad954a62acaca0bd2e8c0db14d3615069ae59390f96d5a7ebd1c3ef",
+    "templates/jade/skin.css": "94258498186445c8cefdc45eedd73b1c0faef43858117abebc6b7765d28c45ad",
+    "templates/jade/title.png": "5777a3838f55df642035ee95691806ff04c69a04d515eb8c5ec5d92459b620b3"
+  },
+  "azure@1.0.0": {
+    "foundation.css": "b04b880e17eba0a1b58d5edeef4074c41c98f757b03396c07bcd4753fe4aa078",
+    "dashboard.css": "08713e123b3cb9ad2e94a2d68afc95521d6dfd64c4f8e812929248fe71e256ba",
+    "templates/azure/skin.css": "ed0882a3b461476acedd4df4d2b4224b9c7ec2b382a12adac35f0d013f89bf5b",
+    "templates/azure/sky.png": "51ee557758a8398e121b4e99ee8c47e5363e345e2960b4505d6b1f85bd552182"
+  }
+}

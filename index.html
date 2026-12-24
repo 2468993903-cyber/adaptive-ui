@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>界面模板库</title>
+<style>
+body{margin:5vw auto;max-width:1420px;width:90%;background:#f7f7f2;color:#142822;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+header,section,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:2px solid;padding-bottom:22px}h1{font-size:clamp(30px,4vw,56px);margin:0;letter-spacing:-.04em}
+small{font:600 13px monospace;color:#00725c;letter-spacing:.1em}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:3vw;margin:32px 0}
+img{display:block;width:100%;height:auto}h2{font-size:21px;margin:12px 0 2px}
+button,input{font:inherit;border:1px solid #9ca9a1;padding:8px 14px;background:transparent;max-width:100%;box-sizing:border-box}
+button{cursor:pointer;color:white;background:#00664f;border-color:#00664f}button:hover{background:#103c32}a{color:#00664f}
+footer{border-top:1px solid #bcc7bb;padding-top:20px}output{overflow-wrap:anywhere;user-select:all}
+</style>
+<header><div><small>GRID / UI LIBRARY</small><h1>界面模板库</h1></div><input type="search" placeholder="搜索风格、编号或颜色" aria-label="筛选模板"></header>
+<main></main><footer><output>点击缩略图打开原版模板，选定后将指令发给开发助手。</output><a href="规范.md">通用设计规范</a></footer>
+<template><article><a target="_blank" rel="noopener"><img loading="lazy"></a><section><div><h2></h2><small></small></div><button>选用并复制指令</button></section></article></template>
+<script src="catalog.js"></script><script>
+const search=document.querySelector('input'),list=document.querySelector('main')
+function render(){
+ list.replaceChildren()
+ for(const item of catalog){
+  if(![item.name,item.id,item.tags].join(' ').includes(search.value.trim()))continue
+  const view=document.querySelector('template').content.cloneNode(true)
+  view.querySelector('h2').textContent=item.name
+  view.querySelector('small').textContent=item.id+' / v'+item.version
+  const picture=view.querySelector('img')
+  picture.src='previews/'+item.id+'.jpg?original'
+  picture.alt='打开'+item.name+'原版模板'
+  view.querySelector('a').href=item.demo||picture.src
+  view.querySelector('button').onclick=async()=>{
+   const prompt='$apply-ui-template 使用 '+item.id+'@'+item.version+' 给当前页面换肤，保留业务内容与交互，按通用规范核验。'
+   const output=document.querySelector('output')
+   output.textContent=prompt
+   try{await navigator.clipboard.writeText(prompt); output.title='已复制';viewButton.textContent='已复制指令'}catch{output.title='请手动复制'}
+   output.scrollIntoView({block:'nearest'})
+  }
+  const viewButton=view.querySelector('button')
+  list.append(view)
+ }
+ if(!list.children.length)list.textContent='没有匹配的模板，请更换关键词。'
+}
+search.oninput=render
+render()
+</script></html>
